@@ -33,8 +33,8 @@ D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira &amp; L. Van
 
 <a href="https://aigods.pt/"><img src="assets/grape.svg" width="74" align="left" alt="AIGODS"></a>
 
-**[Explore aigods.pt](https://aigods.pt/)**
+**[Explore the project on aigods.pt](https://aigods.pt/)**
 
-Meet the AIGODS team, explore the methods behind the project and follow the VIMYRAI doctoral research through its publications and research outputs.
+Discover how AIGODS and VIMYRAI use satellite imagery and climate data to map vineyards and estimate grape yields. Explore the methods, publications and results.
 
-[AIGODS](https://aigods.pt/aigods.html) · [PhD and team](https://aigods.pt/vimyrai.html#team) · [Research outputs](https://aigods.pt/outputs.html) · [info@aigods.pt](mailto:info@aigods.pt)
+[AIGODS](https://aigods.pt/aigods.html) · [Doctoral research](https://aigods.pt/vimyrai.html) · [Research outputs](https://aigods.pt/outputs.html) · [info@aigods.pt](mailto:info@aigods.pt)

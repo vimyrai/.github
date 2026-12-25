@@ -33,8 +33,8 @@ D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira &amp; L. Van
 
 <a href="https://aigods.pt/"><img src="assets/grape.svg" width="74" align="left" alt="AIGODS"></a>
 
-**[Explorar o aigods.pt](https://aigods.pt/pt/)**
+**[Explora o projeto em aigods.pt](https://aigods.pt/pt/)**
 
-Conhece a equipa e os métodos do projeto AIGODS, acompanha o doutoramento VIMYRAI e consulta as publicações e os resultados da investigação.
+Descobre como o AIGODS e o VIMYRAI usam imagens de satélite e dados climáticos para cartografar vinhas e estimar a produção de uva. Explora os métodos, as publicações e os resultados.
 
-[AIGODS](https://aigods.pt/pt/aigods.html) · [Doutoramento e equipa](https://aigods.pt/pt/vimyrai.html#team) · [Resultados](https://aigods.pt/pt/outputs.html) · [info@aigods.pt](mailto:info@aigods.pt)
+[AIGODS](https://aigods.pt/pt/aigods.html) · [Doutoramento](https://aigods.pt/pt/vimyrai.html) · [Resultados](https://aigods.pt/pt/outputs.html) · [info@aigods.pt](mailto:info@aigods.pt)
