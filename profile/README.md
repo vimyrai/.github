@@ -21,9 +21,11 @@ As a [**Visiting Research Scientist**](https://aigods.pt/vimyrai.html#ut-austin)
 <table>
 <tr><td width="1200">
 <strong>Remote sensing-based approaches for automatic vineyard area identification: a systematic review</strong><br>
-D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira &amp; L. Vanneschi<br>
-<em>Smart Agricultural Technology</em> <strong>13</strong> (2026), 101812<br>
-<a href="https://doi.org/10.1016/j.atech.2026.101812"><strong>Read article ↗</strong></a> &nbsp;·&nbsp; <a href="https://doi.org/10.17632/mjrhkf57ms.2">Review dataset ↗</a> · Mendeley Data v2
+D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira &amp; L. Vanneschi
+<ul>
+<li>Article DOI: <a href="https://doi.org/10.1016/j.atech.2026.101812">10.1016/j.atech.2026.101812</a></li>
+<li>Dataset DOI: <a href="https://doi.org/10.17632/mjrhkf57ms.2">10.17632/mjrhkf57ms.2</a></li>
+</ul>
 </td></tr>
 </table>
 
