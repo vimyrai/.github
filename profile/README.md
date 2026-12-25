@@ -1,4 +1,4 @@
-![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/douro.svg)
+![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/vimyrai-phd-v2.svg)
 
 **English** · [Português](README.pt.md)
 
@@ -16,9 +16,14 @@ As a [**Visiting Research Scientist**](https://aigods.pt/vimyrai.html#ut-austin)
 - **Track the growing season.** Compare changes in vegetation with temperature and rainfall over time.
 - **Estimate grape yield.** Use those observations to model production ahead of harvest.
 
-## Research software and data
+## Publications and data
 
-As each paper is published, we’ll link it here to the corresponding code and instructions for reproducing the analysis. Where data licences restrict redistribution, we’ll point readers to the original sources.
+**Remote sensing-based approaches for automatic vineyard area identification: a systematic review**
+
+D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira & L. Vanneschi  
+*Smart Agricultural Technology*, **13** (2026), 101812
+
+[Read the article](https://doi.org/10.1016/j.atech.2026.101812) · [Review dataset on Mendeley Data (v2)](https://doi.org/10.17632/mjrhkf57ms.2)
 
 ---
 

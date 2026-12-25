@@ -1,4 +1,4 @@
-![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/douro.svg)
+![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/vimyrai-phd-v2.svg)
 
 [English](README.md) · **Português**
 
@@ -16,9 +16,14 @@ Como [**Visiting Research Scientist**](https://aigods.pt/pt/vimyrai.html#ut-aust
 - **Acompanhar o ciclo vegetativo.** Comparar a evolução da vegetação com os registos de temperatura e precipitação.
 - **Estimar a produção de uva.** Usar essas observações para modelar a produção antes da vindima.
 
-## Código e dados de investigação
+## Publicações e dados
 
-À medida que os artigos forem publicados, reuniremos aqui as ligações para cada artigo, o código correspondente e as instruções para reproduzir a análise. Quando as licenças limitarem a redistribuição dos dados, indicaremos as fontes originais.
+**Remote sensing-based approaches for automatic vineyard area identification: a systematic review**
+
+D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira & L. Vanneschi  
+*Smart Agricultural Technology*, **13** (2026), 101812
+
+[Ler o artigo](https://doi.org/10.1016/j.atech.2026.101812) · [Dados da revisão no Mendeley Data (v2)](https://doi.org/10.17632/mjrhkf57ms.2)
 
 ---
 
