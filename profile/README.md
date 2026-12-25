@@ -1,4 +1,4 @@
-![VIMYRAI · Douro, Portugal](assets/douro.svg)
+![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/douro.svg)
 
 **English** · [Português](README.pt.md)
 
@@ -6,7 +6,9 @@
 
 How much fruit will a vineyard produce this year? Can we estimate it before harvest?
 
-**VIMYRAI** builds on [AIGODS](https://aigods.pt/) to explore these questions in Portugal’s Douro Demarcated Region. This doctoral research by **Diogo Santos Costa** at **NOVA IMS** combines satellite imagery, climate records and artificial intelligence.
+**VIMYRAI** builds on [AIGODS](https://aigods.pt/) to explore these questions in Portugal’s Douro Demarcated Region. **Diogo Santos Costa** conducts this doctoral research at **NOVA IMS** in Portugal under the supervision of **Prof. Miguel de Castro Neto** and **Prof. André Barriguinha**. The research combines satellite imagery, climate records and artificial intelligence.
+
+As a [**Visiting Research Scientist**](https://aigods.pt/vimyrai.html#ut-austin) at **The University of Texas at Austin**, Diogo works on reproducible integration of Earth observation and climate data at the **Spatially Explicit AI Lab**, hosted by **Dr. Gengchen Mai**.
 
 ## From satellite images to yield estimates
 
@@ -20,6 +22,10 @@ As each paper is published, we’ll link it here to the corresponding code and i
 
 ---
 
-<img src="assets/vimyrai_grapes.png" width="42" align="left" alt="">
+<a href="https://aigods.pt/"><img src="assets/grape.svg" width="74" align="left" alt="AIGODS"></a>
 
-[Project website](https://aigods.pt/) · [Contact](mailto:info@aigods.pt)
+**[Explore aigods.pt](https://aigods.pt/)**
+
+Meet the AIGODS team, explore the methods behind the project and follow the VIMYRAI doctoral research through its publications and research outputs.
+
+[AIGODS](https://aigods.pt/aigods.html) · [PhD and team](https://aigods.pt/vimyrai.html#team) · [Research outputs](https://aigods.pt/outputs.html) · [info@aigods.pt](mailto:info@aigods.pt)

@@ -1,4 +1,4 @@
-![VIMYRAI · Douro, Portugal](assets/douro.svg)
+![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/douro.svg)
 
 [English](README.md) · **Português**
 
@@ -6,7 +6,9 @@
 
 Quanta uva vai produzir uma vinha este ano? Conseguimos estimar a produção antes da vindima?
 
-O **VIMYRAI** dá continuidade ao [AIGODS](https://aigods.pt/pt/) e investiga estas questões na Região Demarcada do Douro. Desenvolvido por **Diogo Santos Costa** no âmbito do doutoramento na **NOVA IMS**, o projeto combina imagens de satélite, dados climáticos e inteligência artificial.
+O **VIMYRAI** dá continuidade ao [AIGODS](https://aigods.pt/pt/) e investiga estas questões na Região Demarcada do Douro. Na **NOVA IMS**, em Portugal, **Diogo Santos Costa** desenvolve esta investigação de doutoramento sob orientação do **Prof. Miguel de Castro Neto** e do **Prof. André Barriguinha**. O trabalho combina imagens de satélite, dados climáticos e inteligência artificial.
+
+Como [**Visiting Research Scientist**](https://aigods.pt/pt/vimyrai.html#ut-austin) na **Universidade do Texas em Austin**, Diogo trabalha na integração reprodutível de dados climáticos e de observação da Terra no **Spatially Explicit AI Lab**, com o **Dr. Gengchen Mai** como investigador anfitrião.
 
 ## Das imagens de satélite à estimativa da produção
 
@@ -20,6 +22,10 @@ O **VIMYRAI** dá continuidade ao [AIGODS](https://aigods.pt/pt/) e investiga es
 
 ---
 
-<img src="assets/vimyrai_grapes.png" width="42" align="left" alt="">
+<a href="https://aigods.pt/"><img src="assets/grape.svg" width="74" align="left" alt="AIGODS"></a>
 
-[Site do projeto](https://aigods.pt/pt/) · [Contacto](mailto:info@aigods.pt)
+**[Explorar o aigods.pt](https://aigods.pt/pt/)**
+
+Conhece a equipa e os métodos do projeto AIGODS, acompanha o doutoramento VIMYRAI e consulta as publicações e os resultados da investigação.
+
+[AIGODS](https://aigods.pt/pt/aigods.html) · [Doutoramento e equipa](https://aigods.pt/pt/vimyrai.html#team) · [Resultados](https://aigods.pt/pt/outputs.html) · [info@aigods.pt](mailto:info@aigods.pt)
