@@ -1,4 +1,4 @@
-![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/vimyrai-phd-v2.svg)
+![VIMYRAI — Vineyard Intelligence, from Mapping to Yield, through Reproducible Analytics Integration](assets/vimyrai-phd-v3.svg)
 
 **English** · [Português](README.pt.md)
 
@@ -8,7 +8,7 @@ How much fruit will a vineyard produce this year? Can we estimate it before harv
 
 **VIMYRAI** builds on [AIGODS](https://aigods.pt/) to explore these questions in Portugal’s Douro Demarcated Region. **Diogo Santos Costa** conducts this doctoral research at **NOVA IMS** in Portugal under the supervision of **Prof. Miguel de Castro Neto** and **Prof. André Barriguinha**. The research combines satellite imagery, climate records and artificial intelligence.
 
-As a [**Visiting Research Scientist**](https://aigods.pt/vimyrai.html#ut-austin) at **The University of Texas at Austin**, Diogo works on reproducible integration of Earth observation and climate data at the **Spatially Explicit AI Lab**, hosted by **Dr. Gengchen Mai**.
+As a [**Visiting Research Fellow**](https://aigods.pt/vimyrai.html#ut-austin) at **The University of Texas at Austin**, Diogo works on reproducible integration of Earth observation and climate data at the **Spatially Explicit AI Lab**, hosted by **Dr. Gengchen Mai**.
 
 ## From satellite images to yield estimates
 
@@ -29,6 +29,10 @@ D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira &amp; L. Van
 </td></tr>
 </table>
 
+## Code
+
+The repositories are still private. The code will be released together with the articles.
+
 ---
 
 <a href="https://aigods.pt/"><img src="assets/grape.svg" width="74" align="left" alt="AIGODS"></a>
@@ -38,3 +42,5 @@ D. Santos Costa, A. Barriguinha, I. Areosa, M. Caetano, I. Teixeira &amp; L. Van
 Discover how AIGODS and VIMYRAI use satellite imagery and climate data to map vineyards and estimate grape yields. Explore the methods, publications and results.
 
 [AIGODS](https://aigods.pt/aigods.html) · [Doctoral research](https://aigods.pt/vimyrai.html) · [Research outputs](https://aigods.pt/outputs.html) · [info@aigods.pt](mailto:info@aigods.pt)
+
+![Doctoral research at NOVA IMS. Visiting research at The University of Texas at Austin. Funding: FCT and UT Austin Portugal Program](assets/vimyrai-institutions.svg)
